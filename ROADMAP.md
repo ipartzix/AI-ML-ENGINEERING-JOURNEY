@@ -246,7 +246,7 @@ ai-ml-engineering-journey/
 │   ├── 03_ANN_Practical/
 │   │   ├── 01_Classification/
 │   │   ├── 02_Regression/
-│   │   └── 03_Projects/
+│   │   └── 03_Functional_API
 │   │
 │   ├── 04_CNN/
 │   │   ├── 01_CNN_Fundamentals/
