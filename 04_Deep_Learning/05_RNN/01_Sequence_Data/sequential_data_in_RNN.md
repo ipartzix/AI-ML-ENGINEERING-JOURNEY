@@ -88,12 +88,3 @@ if __name__ == "__main__":
 2. **Sliding Window:** Fixed/variable-size subarray sums, longest substring without repeats.
 3. **Prefix Sums:** Range-sum queries in `O(1)` after `O(n)` preprocessing.
 4. **Monotonic Stack/Queue:** Next greater element, stock span, histogram areas.
-
----
-
-## 7. Practical Training & Debugging Checklist
-
-* **Gradient clipping:** Use `torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)` to tame exploding gradients during BPTT.
-* **Windowing / Leakage:** Never use random train/test splits on time series. Build sliding windows *after* splitting train/val/test chronologically (or use `TimeSeriesSplit`) so overlapping windows never leak across folds.
-* **Normalization:** Fit scalers (`StandardScaler`, log/diff transforms) strictly on the training split; watch for look-ahead bias in rolling features.
-* **Truncation / BPTT length:** Very long `T` slows training and raises memory pressure—compare truncated BPTT, strided windows, or 1D CNN/Transformer encoders.
