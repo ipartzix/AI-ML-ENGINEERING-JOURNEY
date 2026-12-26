@@ -321,7 +321,7 @@ ai-ml-engineering-journey/
 │ ├── CI_CD
 │ └── Deployment
 │
-├── 09_Research_Implementations/
+├── 09_Research_Paper_Studies/
 │ # Purpose: Reproducing and understanding influential AI papers.
 │ ├── Attention_Is_All_You_Need
 │ ├── BERT
