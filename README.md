@@ -1,4 +1,4 @@
-# AI-ML-ENGINEERING-JOURNEY
+# AI/ML Engineering Journey
 
 <p align="center">
   <img src="https://img.shields.io/badge/00_Orientation-Purple" alt="Orientation">
@@ -14,492 +14,235 @@
   <img src="https://img.shields.io/badge/10_Projects-Green" alt="Projects">
 </p>
 
----
-
-## Overview
-
-This repository documents my complete journey from beginner to AI/ML Engineer.
-
-It follows a structured, depth-first progression covering:
-
-- Mathematical foundations  
-- Python and numerical computing  
-- Machine Learning theory and implementation  
-- Deep Learning systems  
-- Transformers and Large Language Models  
-- MLOps and production-oriented ML  
-- Research paper implementations  
-- End-to-end AI systems  
-
-This is not a tutorial dump.  
-This is a disciplined engineering workspace built from first principles.
+A structured, depth-first record of my progression towards becoming an AI/ML Engineer, built from first principles.
 
 ---
 
-## Mission
-
-The objective of this repository is to:
-
-- Build strong mathematical and computer science foundations  
-- Implement ML and DL algorithms from scratch  
-- Develop system-level thinking  
-- Bridge academic understanding with industry-grade engineering  
-- Transition from student → ML Engineer through documented execution  
-
-This repository represents structured growth, not shortcuts.
+**Connect:** [Portfolio](https://ipartzix-portfolio.vercel.app) · [GitHub](https://github.com/ipartzix) · [LinkedIn](https://linkedin.com/in/ipartzix) · [LeetCode](https://leetcode.com/u/ipartzix/) · [Hugging Face](https://huggingface.co/ipartzix)
 
 ---
 
-## Engineering Philosophy
+## Contents
 
-- Fundamentals over hype  
-- Clarity over memorization  
-- Implementation over theory-only  
-- Systems thinking over isolated scripts  
-- Consistency over intensity  
+[Objectives](#objectives-and-principles) · [Structure](#repository-structure) · [Stack](#technical-stack) · [Timeline](#progress-timeline) · [Projects](#featured-projects) · [Monthly Log](#monthly-log) · [Roadmap](#roadmap)
+
+---
+
+## Objectives and Principles
+
+| Objectives | Principles |
+|---|---|
+| Build strong mathematical and computer science foundations | Fundamentals over hype |
+| Implement ML and DL algorithms from scratch | Clarity over memorization |
+| Develop system-level thinking | Implementation over theory alone |
+| Bridge academic understanding with industry-grade engineering | Systems thinking over isolated scripts |
+| Progress from student to ML Engineer through documented execution | Consistency over intensity |
 
 ---
 
 ## Repository Structure
 
-### 00_Orientation
-Defines goals, rules, tools, and long-term roadmap.
+| Module | Topics | Focus |
+|---|---|---|
+| `00_Orientation` | Goals, rules, tools, roadmap | Direction |
+| `01_Mathematics` | Linear Algebra, Calculus, Probability & Statistics, Discrete Mathematics | Mathematical intuition for ML and DL |
+| `02_Python_Foundations` | Core Python, OOP, NumPy, Pandas, Visualization | Clean, modular code |
+| `03_Machine_Learning` | Theory, supervised and unsupervised learning, evaluation | From-scratch implementation |
+| `04_Deep_Learning` | Neural networks, backpropagation, optimization, CNN, RNN, LSTM | Foundations |
+| `05_Computer_Vision` | Image classification, transfer learning, representation learning | Visual models |
+| `06_NLP` | Preprocessing, embeddings, sequence modeling, Transformers | Language models |
+| `07_LLMs` | Transformer internals, fine-tuning, inference pipelines | Large Language Models |
+| `08_MLOps` | Experiment tracking, deployment, CI/CD | Production mindset |
+| `09_Research_Implementations` | Reproduction of influential AI papers | Deeper understanding |
+| `10_Projects` | End-to-end ML systems | Data ingestion to deployment design |
 
-### 01_Mathematics
-- Linear Algebra  
-- Calculus  
-- Probability & Statistics  
-- Discrete Mathematics  
-
-Focus: Mathematical intuition behind ML and DL.
-
-### 02_Python_Foundations
-- Core Python  
-- Object-Oriented Programming  
-- NumPy  
-- Pandas  
-- Visualization  
-
-Focus: Clean code, modularity, computational thinking.
-
-### 03_Machine_Learning
-- ML theory  
-- Supervised & Unsupervised learning  
-- From-scratch implementations  
-- Evaluation and model understanding  
-
-### 04_Deep_Learning
-- Neural networks  
-- Backpropagation  
-- Optimization  
-- CNN, RNN, LSTM foundations  
-
-### 05_Computer_Vision
-- Image classification  
-- Transfer learning  
-- Representation learning  
-
-### 06_NLP
-- Text preprocessing  
-- Embeddings  
-- Sequence modeling  
-- Transformer foundations  
-
-### 07_LLMs
-- Transformer internals  
-- Fine-tuning workflows  
-- Inference pipelines  
-
-### 08_MLOps
-- Experiment tracking  
-- Deployment concepts  
-- CI/CD fundamentals  
-- Production mindset  
-
-### 09_Research_Implementations
-Reproducing influential AI research papers for deeper understanding.
-
-### 10_Projects
-Complete ML systems from data ingestion to evaluation and deployment design.
-
-Some larger production-grade systems may also have independent repositories, while conceptual and developmental work remains documented here.
+Some larger systems are maintained in independent repositories.
 
 ---
 
 ## Technical Stack
 
-Core Tools & Libraries Used:
-
-- Python  
-- NumPy  
-- Pandas  
-- Matplotlib  
-- scikit-learn  
-- PyTorch (planned for deep learning stages)  
-- Docker & MLflow (planned for MLOps stage)  
-
----
-
-## January Progress — Foundations Completed
-
-### Python Foundations
-- Completed Python from fundamentals to advanced concepts  
-- Strong understanding of:
-  - Core data types and control flow  
-  - Modular programming  
-  - Object-Oriented Programming (OOP)  
-  - Clean architecture principles  
-
-### Project: Library Management System
-- Designed and implemented a complete OOP-based system  
-- Applied abstraction, encapsulation, and modular design  
-- Focused on structured code organization  
-
-### Mathematics for ML
-- Calculus: Optimization intuition and gradient understanding  
-- Linear Algebra: Vectors, matrices, transformations, determinants  
-
-### Numerical Computing
-- NumPy: Vectorized computation, broadcasting, matrix operations  
-- Applied numerical reasoning beyond simple library usage  
-
-**Outcome:**  
-Built a strong theoretical and computational foundation for Machine Learning engineering.
+| Category | Tools |
+|---|---|
+| Language | Python |
+| Data and visualization | NumPy, Pandas, Matplotlib |
+| Machine Learning | scikit-learn, XGBoost |
+| Deep Learning and LLMs | PyTorch, Hugging Face Transformers, LoRA |
+| Databases | MySQL, PostgreSQL |
+| Environment | Jupyter Notebook |
+| Planned | Docker, MLflow |
 
 ---
 
-## February Progress — Data Handling Foundations
+## Progress Timeline
 
-### Data Analysis Foundations
-
-Focused on working with structured datasets and developing practical skills required for machine learning workflows.
-
-Worked extensively with:
-
-- **NumPy**
-  - Matrix operations
-  - Vectorized computation
-  - Broadcasting techniques
-  - Numerical manipulation of datasets
-
-- **Pandas**
-  - Data cleaning and preprocessing
-  - Data transformation and filtering
-  - Handling missing values
-  - Structured dataset manipulation
-
-### Data Visualization
-
-- Learned **Matplotlib** for visual data exploration
-- Practiced plotting distributions, scatter plots, and feature relationships
-
-### Project: Exploratory Data Analysis
-
-Performed a basic **Exploratory Data Analysis (EDA)** project.
-
-Key tasks included:
-
-- Data cleaning and preparation
-- Handling missing values
-- Understanding feature relationships
-- Visual exploration of patterns within the dataset
-
-### Feature Engineering (Started)
-
-Began studying techniques used to prepare raw data for machine learning models.
-
-Current topics:
-
-- Handling missing values
-- Encoding categorical variables
-- Basic scaling techniques
-- Data transformation methods
-
-### Algorithmic Thinking
-
-Started **Data Structures and Algorithms in Python** to strengthen computational problem-solving skills.
-
-### Mathematical Foundations
-
-Began studying **Probability** to build stronger statistical intuition for machine learning models.
-
-### Codebase Improvements
-
-- Converted mathematical experimentation notebooks into **clean Python scripts**
-- Focused on improving **code organization and maintainability**
-
-**Outcome:**  
-Transitioned from theoretical foundations to practical dataset handling, exploratory analysis, and feature preparation,
-establishing the groundwork for structured machine learning workflows.
-
----
-## March Progress — Machine Learning Foundations & First Model
-
-March was focused on strengthening Machine Learning fundamentals while taking the first step into real model building, alongside managing semester academics.
-
-After working with data handling and EDA in February, this month focused more on feature engineering concepts and practical ML implementation.
-
-### What I Worked On
-
-### Feature Engineering
-Continued studying feature engineering concepts including:
-
-- Feature construction
-- Feature splitting
-- Understanding the curse of dimensionality
-- Improving intuition behind preprocessing decisions
-
-### Machine Learning Foundations
-- Strengthened core ML concepts alongside implementation
-- Improved understanding of how preprocessing impacts model performance
-
-### Algorithmic Thinking
-- Continued **DSA in Python** for long-term interview preparation
-
-### Workflow & Experimentation
-- Maintained experimentation workflow using **Jupyter Notebook**
+| Month | Theme | Key Milestone |
+|---|---|---|
+| January | Foundations | Library Management System (Python OOP) |
+| February | Data handling | Exploratory Data Analysis on the Titanic dataset |
+| March | First ML model | Student Pass/Fail Prediction (Random Forest) |
+| April | Optimization and mathematics | Gradient Descent and PCA |
+| May | Databases and regression | Regularized regression and MySQL |
+| June | Classification basics | Logistic Regression and KNN |
+| July | Deep Learning entry | LeafScanAI (first end-to-end computer vision project) |
+| August | Classical ML depth | KNN and sentiment analysis projects |
+| September | Ensembles and clustering | From-scratch implementations |
+| October | Transformers | LayoutLMv3 fine-tuning |
+| November | Optimizers and vision | LeafScanAI completed, DocVault model published |
+| December | LLM fine-tuning | Banking Intent Intelligence |
 
 ---
 
-### Practical Milestone — Student Pass/Fail Prediction Model
+## Featured Projects
 
-Built a basic Machine Learning classification project using **Random Forest**.
-
-#### Project Details
-
-- Dataset Size: ~200 student records
-- Features:
-  - Attendance
-  - Previous Marks
-  - Study Hours
-
-#### Result
-
-- Achieved approximately **85% accuracy**
-
-### Key Learnings
-
-This project helped me understand:
-
-- End-to-end ML workflow
-- Data preprocessing and feature preparation
-- Model training and evaluation
-- Importance of feature quality over only model selection
+| Project | Description | Technology | Result |
+|---|---|---|---|
+| [Banking Intent Intelligence](https://github.com/ipartzix/banking-intent-intelligence) | Classifies 77 banking intents and rejects off-topic messages | Qwen3-0.6B, LoRA | 92.5% accuracy (400 held-out messages), [model](https://huggingface.co/ipartzix/qwen3-0.6b-banking-intent) |
+| [LeafScanAI](https://github.com/ipartzix/LeafScanAI) | Crop disease classification from leaf images | PyTorch, CNN | 95.47% test accuracy |
+| [DocVault](https://github.com/ipartzix/DocVault) | Document classification (group project) | LayoutLMv3 | [Published model](https://huggingface.co/ipartzix/docvault-layoutlmv3) |
 
 ---
 
-### Next Steps
+## Monthly Log
 
-- Improve the model using:
-  - Hyperparameter tuning
-  - Feature selection
-- Start building structured ML pipelines using **Scikit-learn**
-- Work on 1–2 additional real-world ML projects
-- Continue DSA alongside ML preparation
+### January: Foundations
 
-**Outcome:**  
-Transitioned from theoretical ML understanding to practical model building and workflow implementation while maintaining consistency under academic constraints.
+| Area | Work Completed |
+|---|---|
+| Python | Fundamentals to advanced concepts, OOP, modular design |
+| Project | Library Management System applying abstraction and encapsulation |
+| Mathematics | Calculus (gradients, optimization), Linear Algebra (vectors, matrices, transformations, determinants) |
+| Numerical computing | NumPy vectorization, broadcasting, matrix operations |
 
----
-## April Progress — Optimization & Mathematical Understanding
+### February: Data Handling
 
-April focused more on understanding how Machine Learning algorithms work internally rather than only applying models.
+| Area | Work Completed |
+|---|---|
+| Data processing | NumPy and Pandas for cleaning, filtering and transformation |
+| Visualization | Matplotlib distributions, scatter plots, feature relationships |
+| Project | [Exploratory Data Analysis on the Titanic dataset](https://lnkd.in/g7vbt4pR) |
+| Feature Engineering | Missing values, categorical encoding, scaling |
+| Foundations | Started DSA in Python and Probability |
+| Code quality | Converted mathematics notebooks into clean Python scripts |
 
-After building the first ML project in March, attention shifted toward optimization, mathematical foundations, and model behavior while continuing DSA and semester academics.
+### March: First Machine Learning Model
 
-### What I Focused On
+| Area | Work Completed |
+|---|---|
+| Feature Engineering | Feature construction and splitting, curse of dimensionality |
+| Project | Student Pass/Fail Prediction using Random Forest |
+| Data | About 200 records: attendance, previous marks, study hours |
+| Result | About 85% accuracy |
+| Learning | End-to-end workflow; feature quality matters alongside model choice |
 
-### Optimization Algorithms
+### April: Optimization and Mathematics
 
-Studied **Gradient Descent** in depth:
+| Area | Work Completed |
+|---|---|
+| Optimization | Batch, Stochastic and Mini-batch Gradient Descent |
+| Dimensionality reduction | Principal Component Analysis |
+| Evaluation | MAE, MSE, RMSE |
+| Mathematics | Matrix operations inside ML algorithms |
 
-- Batch Gradient Descent
-- Stochastic Gradient Descent (SGD)
-- Mini-batch Gradient Descent
+### May: Databases and Regression
 
-Focus:
-- Understanding how models learn
-- Weight updates during training
-- Optimization behavior over iterations
+| Area | Work Completed |
+|---|---|
+| MySQL | Tables, queries, constraints, primary and foreign keys, joins |
+| Regression | Linear, Multiple Linear, Lasso (L1), Ridge (L2), Elastic Net |
+| DSA | Arrays, strings, searching, sorting |
 
-### Dimensionality Reduction
+### June: Classification Basics
 
-Studied **Principal Component Analysis (PCA)**:
+| Area | Work Completed |
+|---|---|
+| Machine Learning | Linear Regression revision, Logistic Regression, KNN |
+| SQL | Queries and joins in MySQL |
+| Context | Reduced pace due to Semester 6 examinations |
 
-- Dimensionality reduction concepts
-- Preserving important information from high-dimensional datasets
-- Understanding variance and feature compression
+### July: Deep Learning and Computer Vision
 
-### Regression Evaluation Metrics
+| Area | Work Completed |
+|---|---|
+| Classical ML | Logistic Regression revision, decision boundaries, evaluation |
+| Neural networks | ANN: activations, forward propagation, backpropagation |
+| Computer Vision | CNN: convolution, pooling, feature extraction |
+| Project | [Crop Disease Classification System](https://github.com/ipartzix/LeafScanAI) (PyTorch) |
+| Result | 95.47% test accuracy |
 
-Worked on understanding regression metrics including:
+### August: Classical ML Depth
 
-- MAE (Mean Absolute Error)
-- MSE (Mean Squared Error)
-- RMSE (Root Mean Squared Error)
+| Area | Work Completed |
+|---|---|
+| Evaluation | Confusion Matrix, Precision, Recall, F1 Score, ROC-AUC |
+| Algorithms | KNN, Naive Bayes, Decision Trees, SVM (linear, kernel, soft margin) |
+| Ensembles | Introduction to Voting, Bagging, Boosting, Stacking |
+| Projects | Breast Cancer Prediction (KNN); Sentiment Analysis on 50,000 IMDb reviews |
+| Database | PostgreSQL fundamentals |
 
-Focus:
-- Understanding when and why each metric is used
-- Importance of evaluation beyond simple accuracy
+### September: Ensembles and Unsupervised Learning
 
-### Mathematical Foundations
+| Area | Work Completed |
+|---|---|
+| Ensembles | Bagging, Random Forest, Voting, AdaBoost, Gradient Boosting, XGBoost, Stacking |
+| Unsupervised | K-Means, Hierarchical Clustering, DBSCAN |
+| Evaluation | Learning curves, underfitting and overfitting |
+| SQL and DSA | PostgreSQL aggregation and joins; core data structures in Python |
+| Method | Build from scratch, then compare with scikit-learn |
 
-- Strengthened matrix operation fundamentals
-- Improved understanding of how data transformations occur internally inside ML algorithms
+### October: Deep Learning and Transformers
 
-### Algorithmic Thinking
+| Area | Work Completed |
+|---|---|
+| Deep Learning | Perceptrons, MLPs, loss functions, optimization |
+| Transformers | Architecture concepts and applications |
+| Document AI | LayoutLMv3 fine-tuning for document classification |
+| Course | Advanced Learning Algorithms (DeepLearning.AI and Stanford Online) |
+| DSA | LeetCode practice in Python |
 
-- Continued DSA practice in Python for long-term interview preparation
+### November: Optimization and Computer Vision
 
-### Workflow & Experimentation
+| Area | Work Completed |
+|---|---|
+| Optimizers | SGD, Momentum, AdaGrad, RMSprop, Adam, AdamW |
+| Training | Effect of hyperparameters |
+| Projects | Completed LeafScanAI; published the [DocVault](https://github.com/ipartzix/DocVault) model on Kaggle (group project) |
+| DSA | Continued LeetCode practice |
 
-- Continued using **Jupyter Notebook** for experiments and structured learning tracking
+### December: LLM Fine-Tuning
 
----
-## May Progress — Data Foundations, Machine Learning & Problem Solving
+**Banking Intent Intelligence:** Qwen3-0.6B fine-tuned with LoRA on a Kaggle T4. [Code](https://github.com/ipartzix/banking-intent-intelligence) · [Model](https://huggingface.co/ipartzix/qwen3-0.6b-banking-intent)
 
-May was focused on strengthening my foundations in both Database Management Systems, Machine Learning, and Data Structures & Algorithms (DSA). My goal this month was to build a deeper understanding of the fundamentals that power modern software and AI systems.
+| Metric | Result |
+|---|---|
+| Accuracy (400 held-out messages) | 92.5%, against 77.75% for a zero-shot Gemini 3.5 Flash-Lite prompt |
+| Input tokens per query | About 21x fewer than the baseline |
+| CPU inference time | About 1.3 s per query |
+| Off-topic recall | 68.6% to 96.1% with an explicit out-of-scope class |
+| False rejection of valid messages | About 5% to 0.25% |
+| Training data needed to overtake baseline | Between 950 and 2,375 examples |
 
-### Focused On:
+| Key Learning | Evidence |
+|---|---|
+| Compare models fairly | An apparent v1 to v2 gain came from a decoding change |
+| Train explicitly on what to refuse | A confidence threshold caught only 68.6% of off-topic messages |
+| Test on harder data | 84.4% on a hand-written hard set, 96–98% on easier sets |
 
-• Learned MySQL fundamentals and database operations
-→ Creating tables, managing data, writing queries, and understanding relational databases
-
-• Explored important SQL concepts
-→ Constraints, Primary Keys, Foreign Keys, Joins, and Data Manipulation
-
-• Studied core Supervised Machine Learning algorithms
-→ Understanding how machine learning models learn from labeled data
-
-• Learned Linear Regression in depth
-→ Understanding the relationship between features and predictions
-
-• Explored Multiple Linear Regression
-→ Working with multiple input variables for better predictions
-
-• Studied Lasso Regression (L1 Regularization)
-→ Feature selection and reducing model complexity
-
-• Learned Ridge Regression (L2 Regularization)
-→ Preventing overfitting and improving model generalization
-
-• Explored Elastic Net Regression
-→ Combining the benefits of both Lasso and Ridge regularization
-
-• Continued DSA practice in Python
-→ Solved problems involving Arrays, Strings, Searching, Sorting, and basic algorithmic thinking
-
-• Strengthened problem-solving skills
-→ Focused on writing optimized solutions and improving coding consistency
-
-### Key Takeaways:
-
-- Strong fundamentals in databases are essential for handling real-world data
-- Regression algorithms provide the foundation for many machine learning models
-- Regularization techniques help create more reliable and robust models
-- DSA improves logical thinking and problem-solving ability
-- Consistency matters more than speed when building technical skills
-
----
-
-### Key Takeaways
-
-- Machine Learning is heavily dependent on mathematics and optimization
-- Gradient Descent improved understanding of how models iteratively improve
-- PCA demonstrated the importance of handling high-dimensional data efficiently
-- Evaluation metrics are critical for understanding real model performance
-
----
-
-### Next Steps
-
-- Implement Gradient Descent from scratch
-- Apply PCA on real-world datasets
-- Begin hyperparameter tuning
-- Build 1–2 structured ML projects
-- Continue DSA alongside ML preparation
-
-**Outcome:**  Developed stronger intuition for optimization, dimensionality reduction, and mathematical foundations behind Machine Learning systems.
+**Limitations:** one training seed, a 400-message test set and a single zero-shot baseline prompt. The comparison applies to that prompt, not to Gemini in general.
 
 ---
 
-## June Progress — Consistency, Classification & Core ML
+## Roadmap
 
-June wasn't as productive as I had planned, and honestly, I'm okay with that.
-
-Most of my time went into preparing for my 6th semester exams, so I couldn't spend as much time on AI/ML as I usually do. There were days when I couldn't study at all, but whenever I got some free time, I made sure to keep learning.
-
-## What I learned this month:
-
-• Revised Linear Regression to strengthen my understanding
-
-• Learned Logistic Regression
-→ Understanding how machine learning models solve classification problems
-
-• Explored K-Nearest Neighbors (KNN)
-→ Learning how predictions are made based on the nearest data points
-
-• Continued learning MySQL
-→ Practiced SQL queries, joins, and worked on improving my database fundamentals
-
-## I realized
-
-This month reminded me that not every month has to be filled with projects or big achievements. Sometimes, your priority is something else, and that's completely fine. What matters is that you don't stop learning.
-
-Now that my semester exams are over, I'm looking forward to getting back to building projects, learning more ML algorithms, and staying consistent with my AI/ML journey.
-
-Every month teaches something. This month taught me the importance of consistency, even if the progress is small.
-
----
-## July Progress — From Classical ML to Deep Learning
-
-
-
-July was my **most project-focused month so far** in my AI/ML journey. This month, I continued strengthening my Classical Machine Learning fundamentals while taking a major step into **Deep Learning and Computer Vision**.
-
-###  What I Focused On
-
-* Revised **Logistic Regression** and strengthened my understanding of classification.
-* Learned **Artificial Neural Networks (ANNs)**, including neurons, hidden layers, activation functions, forward propagation, and backpropagation.
-* Explored **Convolutional Neural Networks (CNNs)** and how they are used for image classification.
-* Built my first end-to-end **Crop Disease Classification System**  using plant leaf images.
-* Used **PyTorch** for training and evaluation and achieved **95.47% test accuracy**.
-* Gained hands-on experience with the complete ML workflow — **data preprocessing, dataset splitting, training, validation, testing, and evaluation**.
-
-###  Key Takeaways
-
-This month helped me understand that strong **Classical ML fundamentals provide a solid foundation for Deep Learning**. I also realized that practical implementation plays a huge role in turning theoretical knowledge into real-world skills.
-
-July was an important milestone in my journey as I moved from **learning ML algorithms to building and applying them in a real-world Computer Vision project**.
-
-###  Next Steps
-
-My focus for the coming months will be on **Transfer Learning, advanced CNN architectures, project deployment, and deeper Machine Learning & Deep Learning concepts**, while continuing to improve my DSA and problem-solving skills.
-
-Excited to keep learning, building, and making consistent progress. 🚀
-
-#AI #MachineLearning #DeepLearning #ComputerVision #PyTorch #Python #AIJourney #LearningInPublic
+| Priority | Goal |
+|---|---|
+| Deep Learning | Strengthen fundamentals and consolidate CNN implementation |
+| DSA | Continue LeetCode practice in Python (71 problems solved as of December 2026) |
+| Academics | Prepare for Semester 7 examinations in January |
+| Engineering | Convert all Jupyter notebooks into Python scripts |
 
 ---
 
-## Current Status
+**Long-term vision:** Student → Practitioner → Engineer → Systems Thinker
 
-- Actively maintained  
-- Updated alongside learning progression  
-- Structure refined as understanding deepens  
-- Focused on depth, precision, and engineering discipline  
-- Convert all jupitor notebook in python script  
-
----
-
-## Long-Term Vision
-
-This repository represents the documented transformation:
-
-**Student → Practitioner → Engineer → Systems Thinker**
-
-Every section builds toward production-ready ML capability and advanced AI system design.
-
----
-
-*This is an evolving engineering journal of building AI systems from first principles.*
+*An actively maintained engineering journal of building AI systems from first principles.*
